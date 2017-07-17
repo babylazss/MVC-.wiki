@@ -19,7 +19,17 @@
 
 
 
+### 显示和编辑模板
 
+允许创建强类型视图
+例如：@Html.DisplayFor(model=>Model.Product)
+
+
+
+### Html.RenderAction
+
+
+RenderAction()帮助方法先执行控制器操作,然后将HTML输出结果插入到父视图
 
 
 
